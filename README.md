@@ -32,8 +32,8 @@ This tool helps content creators **repurpose long videos** into short, viral cli
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/USERNAME/youtube-shorts-generator.git
-cd youtube-shorts-generator
+git clone https://github.com/USERNAME/youtube-shorts-generator.git](https://github.com/streamvc787-sys/stream_clipping.git
+cd stream_clipping
 ```
 
 ### 2️⃣ Install Dependencies
